@@ -1,0 +1,13 @@
+Package: clinvarconflict
+Title: Historical ClinVar Classification Conflict Scoring
+Version: 0.1.0
+Authors@R: person("Siqi.Liu", email = "297228706+SiqiLiu-647746@users.noreply.github.com", role = c("aut", "cre"))
+Description: Predicts historical classification conflict for pre-annotated
+    human variants using the frozen BIO215 XGBoost model. Includes an
+    input schema and worked examples for research and teaching.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.5.0)
+Imports: stats, utils, xgboost (>= 3.2.1.1)
+Suggests: glmnet, ranger
+Config/roxygen2/version: 8.1.1

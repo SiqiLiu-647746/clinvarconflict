@@ -1,0 +1,192 @@
+{
+  "id": "BIO215-2152026-v1",
+  "data_sha256": "53061e207d437af397028760be5bc566d216f6932e21db5a10322b843c41689a",
+  "model_sha256": "6cf722866ed922d74ddd3a30c9e31ff7c754cfb3c25cb3f68f5d395f3ae13120",
+  "split_sha256": "549a3493f9b7d75d8586ca27e8856baf90b7324a8cb72772344ae10cd5939f9a",
+  "fields": ["AF_ESP", "AF_EXAC", "AF_TGP", "Consequence", "IMPACT"],
+  "p1": true,
+  "fe": false,
+  "config": {
+    "algorithm": "xgboost",
+    "depth": 4,
+    "eta": 0.0586423888709396,
+    "subsample": 0.783401829539798,
+    "colsample": 0.953259932575747,
+    "child": 6,
+    "rounds": 300
+  },
+  "threshold": 0.266514360904694,
+  "R": "R version 4.5.0 (2025-04-11 ucrt)",
+  "selected_experiment": "E4_25_fixed",
+  "version": "1.0",
+  "encoded_features": ["AF_ESP", "AF_EXAC", "AF_TGP", "Consequence__3_prime_UTR_variant", "Consequence__5_prime_UTR_variant", "Consequence__frameshift_variant", "Consequence__inframe_deletion", "Consequence__intron_variant", "Consequence__missense_variant", "Consequence__missense_variant.splice_region_variant", "Consequence__splice_acceptor_variant", "Consequence__splice_donor_variant", "Consequence__splice_region_variant.intron_variant", "Consequence__splice_region_variant.synonymous_variant", "Consequence__stop_gained", "Consequence__synonymous_variant", "IMPACT__HIGH", "IMPACT__LOW", "IMPACT__MODERATE", "IMPACT__MODIFIER"],
+  "training_threads": 2,
+  "fold_sha256": "ec6470ce241323b96ef6e9db7c5eb232eeedab4877271dd4ffd9543fdc465a79",
+  "software": [
+    {
+      "Package": "R6",
+      "Version": "2.6.1"
+    },
+    {
+      "Package": "RColorBrewer",
+      "Version": "1.1-3"
+    },
+    {
+      "Package": "Rcpp",
+      "Version": "1.1.2"
+    },
+    {
+      "Package": "RcppEigen",
+      "Version": "0.3.4.0.2"
+    },
+    {
+      "Package": "S7",
+      "Version": "1.0.0"
+    },
+    {
+      "Package": "cli",
+      "Version": "3.6.6"
+    },
+    {
+      "Package": "cpp11",
+      "Version": "0.5.5"
+    },
+    {
+      "Package": "data.table",
+      "Version": "1.18.6.1"
+    },
+    {
+      "Package": "digest",
+      "Version": "0.6.39"
+    },
+    {
+      "Package": "dplyr",
+      "Version": "1.2.1"
+    },
+    {
+      "Package": "farver",
+      "Version": "2.1.2"
+    },
+    {
+      "Package": "foreach",
+      "Version": "1.5.2"
+    },
+    {
+      "Package": "generics",
+      "Version": "0.1.4"
+    },
+    {
+      "Package": "ggplot2",
+      "Version": "4.0.4"
+    },
+    {
+      "Package": "glmnet",
+      "Version": "5.2"
+    },
+    {
+      "Package": "glue",
+      "Version": "1.8.1"
+    },
+    {
+      "Package": "gtable",
+      "Version": "0.3.6"
+    },
+    {
+      "Package": "hardhat",
+      "Version": "1.4.4"
+    },
+    {
+      "Package": "isoband",
+      "Version": "0.3.0"
+    },
+    {
+      "Package": "iterators",
+      "Version": "1.0.14"
+    },
+    {
+      "Package": "jsonlite",
+      "Version": "2.0.0"
+    },
+    {
+      "Package": "labeling",
+      "Version": "0.4.3"
+    },
+    {
+      "Package": "lifecycle",
+      "Version": "1.0.5"
+    },
+    {
+      "Package": "magrittr",
+      "Version": "2.0.5"
+    },
+    {
+      "Package": "patchwork",
+      "Version": "1.3.2"
+    },
+    {
+      "Package": "pillar",
+      "Version": "1.11.1"
+    },
+    {
+      "Package": "pkgconfig",
+      "Version": "2.0.3"
+    },
+    {
+      "Package": "ranger",
+      "Version": "0.18.0"
+    },
+    {
+      "Package": "rlang",
+      "Version": "1.3.0"
+    },
+    {
+      "Package": "scales",
+      "Version": "1.4.0"
+    },
+    {
+      "Package": "shape",
+      "Version": "1.4.6.1"
+    },
+    {
+      "Package": "sparsevctrs",
+      "Version": "0.4.0"
+    },
+    {
+      "Package": "tibble",
+      "Version": "3.3.1"
+    },
+    {
+      "Package": "tidyselect",
+      "Version": "1.2.1"
+    },
+    {
+      "Package": "utf8",
+      "Version": "1.2.6"
+    },
+    {
+      "Package": "vctrs",
+      "Version": "0.7.3"
+    },
+    {
+      "Package": "viridisLite",
+      "Version": "0.4.3"
+    },
+    {
+      "Package": "withr",
+      "Version": "3.0.3"
+    },
+    {
+      "Package": "xgboost",
+      "Version": "3.2.1.1"
+    },
+    {
+      "Package": "yardstick",
+      "Version": "1.5.0"
+    }
+  ],
+  "pipeline_sha256": {
+    "preprocess": "e1caf61121fb52257df5376a47990cad1fb0ac2299255476d2967710cdf236f9",
+    "algorithm": "23398a4d90bb47d0f341fdc16380efec4f4dbc719383f48d543f3df610f9ce37",
+    "prediction": "79c14ee208b5e068c493fc409de931c7e32c553299808c7cfdc1dc1464b87c5c"
+  }
+}

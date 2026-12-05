@@ -1,0 +1,6 @@
+"field","type","definition","example","required_column","missing_value_allowed","rule"
+"AF_ESP","numeric","ESP allele frequency","0.0771",TRUE,TRUE,"Finite number in [0,1] or missing"
+"AF_EXAC","numeric","ExAC allele frequency","0.10020",TRUE,TRUE,"Finite number in [0,1] or missing"
+"AF_TGP","numeric","1000 Genomes allele frequency","0.1066",TRUE,TRUE,"Finite number in [0,1] or missing"
+"Consequence","string","VEP consequence terms","missense_variant",TRUE,TRUE,"String or missing"
+"IMPACT","string","VEP predicted impact category","MODERATE",TRUE,TRUE,"HIGH, MODERATE, LOW, MODIFIER or missing"
